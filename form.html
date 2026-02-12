@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}Mentor Form | Digital Mentor{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>🎓 Get Mentored</h1>
+    <p class="subtitle">Tell us about yourself to get personalized guidance</p>
+
+    <form method="POST" action="/form">
+
+        <label>Academic Year</label>
+        <select name="year" required>
+            <option value="1st Year">1st Year</option>
+            <option value="2nd Year">2nd Year</option>
+            <option value="3rd Year">3rd Year</option>
+            <option value="4th Year">4th Year</option>
+        </select>
+
+        <label>Career Goal</label>
+        <select name="goal" required>
+            <option value="job">Job</option>
+            <option value="higher">Higher Studies</option>
+            <option value="other">Other</option>
+        </select>
+
+        <label>Daily Study Time (hours)</label>
+        <input type="number" name="time" min="1" max="10" required>
+
+        <div class="actions">
+            <button type="submit" class="btn">🚀 Get Mentoring</button>
+        </div>
+
+    </form>
+
+</div>
+
+{% endblock %}

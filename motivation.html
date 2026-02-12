@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Motivation | Digital Mentor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+    <div class="nav-logo">📘 Digital Mentor</div>
+
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/dashboard">Dashboard</a></li>
+        <li><a href="/daily_plan">Daily Plan</a></li>
+        <li><a href="/motivation" class="active">Motivation</a></li>
+        <li><a href="/resources">Resources</a></li>
+    </ul>
+</nav>
+
+<!-- ===== MOTIVATION CONTENT ===== -->
+<div class="container">
+
+    <h1>🔥 Daily Motivation</h1>
+    <p class="subtitle">
+        Stay inspired. Stay consistent. Success will follow.
+    </p>
+
+    <!-- Greeting -->
+    <h3 id="greeting" class="greeting"></h3>
+
+    <!-- Quote Card -->
+    <div class="mentor-tip" style="text-align:center;">
+        <h2>💬 Quote of the Moment</h2>
+        <p id="quote" style="font-size:18px; font-style:italic;">
+            Discipline today builds freedom tomorrow.
+        </p>
+
+        <button onclick="changeQuote()" class="btn">
+            🔄 Change Quote
+        </button>
+    </div>
+
+    <!-- Motivation Sections -->
+    <div class="plan-grid" style="margin-top:30px;">
+
+        <div class="plan-card">
+            <h2>🎯 Focus</h2>
+            <p>
+                Focus on what you can control today.
+                One task at a time. One step forward.
+            </p>
+        </div>
+
+        <div class="plan-card">
+            <h2>⏳ Consistency</h2>
+            <p>
+                You don’t need to be perfect.
+                You just need to be consistent.
+            </p>
+        </div>
+
+        <div class="plan-card">
+            <h2>🚀 Growth</h2>
+            <p>
+                Every hour you invest today
+                compounds into your future success.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Actions -->
+    <div class="actions">
+        <a href="/dashboard" class="btn">📊 Go to Dashboard</a>
+        <a href="/daily_plan" class="btn secondary">📅 Daily Plan</a>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

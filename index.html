@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Mentor | Your Study Companion</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-logo">📘 Digital Mentor</div>
+    <ul class="nav-links">
+        <li><a href="/" class="active">Home</a></li>
+        <li><a href="/daily_plan">Daily Plan</a></li>
+        <li><a href="/motivation">Motivation</a></li>
+        <li><a href="/resources">Resources</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>You don’t have to figure out your future alone.</h1>
+        <p>
+            Digital Mentor helps students plan studies, stay motivated,
+            and grow step by step — without pressure.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="/form" class="btn">🌱 Start My Journey</a>
+            <a href="/dashboard" class="btn outline">📊 View Dashboard</a>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="{{ url_for('static', filename='images/studying.svg') }}"
+             alt="Student studying">
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+    <h2>Why students love Digital Mentor 💙</h2>
+
+    <div class="feature-grid">
+        <div class="feature-card">
+            <h3>📅 Simple Daily Plans</h3>
+            <p>No overload. Just clear tasks you can actually complete.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>🎯 Focused Guidance</h3>
+            <p>Designed specially for engineering & college students.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>🌿 Stress-Free Learning</h3>
+            <p>Consistency over pressure. Progress over perfection.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta">
+    <h2>Your future is built quietly, daily.</h2>
+    <p>Start today. Even one focused hour matters.</p>
+    <a href="/form" class="btn secondary">📘 Get My Study Plan</a>
+</section>
+
+<footer class="footer">
+    <p>© 2026 Digital Mentor | Built with 💙 for students</p>
+</footer>
+
+</body>
+</html>          give me the updated index.html

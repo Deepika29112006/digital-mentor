@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+
+{% block title %}Daily Plan | Digital Mentor{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>📅 Your Daily Study Plan</h1>
+
+    <!-- Greeting -->
+    <h3 id="greeting" class="greeting"></h3>
+
+    <p class="subtitle">
+        A simple, focused plan designed to help you grow every day.
+    </p>
+
+    <!-- Toggle Button -->
+    <div class="actions">
+        <button onclick="togglePlan()" class="btn secondary">
+            👁️ Show / Hide Study Plan
+        </button>
+    </div>
+
+    <!-- Daily Plan -->
+    <div id="dailyPlan" class="plan-grid">
+
+        <div class="plan-card morning">
+            <h2>🌅 Morning</h2>
+            <p>Fresh mind = Best learning time</p>
+            <ul>
+                <li>Revise previous topics</li>
+                <li>Learn new concepts</li>
+                <li>Watch short explanation videos</li>
+            </ul>
+        </div>
+
+        <div class="plan-card afternoon">
+            <h2>🌞 Afternoon</h2>
+            <p>Practice & apply what you learned</p>
+            <ul>
+                <li>Problem solving / coding</li>
+                <li>Assignments or projects</li>
+                <li>Hands-on practice</li>
+            </ul>
+        </div>
+
+        <div class="plan-card night">
+            <h2>🌙 Night</h2>
+            <p>Light work & reflection</p>
+            <ul>
+                <li>Revision & notes</li>
+                <li>Plan for tomorrow</li>
+                <li>Reading or recap</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Motivation -->
+    <div class="mentor-tip">
+        💡 <strong>Motivation:</strong>
+        <p id="quote">
+            Consistency beats intensity. Even 1–2 focused hours daily can change your future.
+        </p>
+
+        <button onclick="changeQuote()" class="btn">
+            🔄 Change Quote
+        </button>
+    </div>
+
+    <div class="actions">
+        <a href="/form" class="btn">🔁 Try Again</a>
+        <a href="/" class="btn secondary">🏠 Home</a>
+    </div>
+
+</div>
+
+{% endblock %}

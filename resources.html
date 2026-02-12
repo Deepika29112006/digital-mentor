@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Resources | Digital Mentor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+    <div class="nav-logo">📘 Digital Mentor</div>
+
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/dashboard">Dashboard</a></li>
+        <li><a href="/daily_plan">Daily Plan</a></li>
+        <li><a href="/motivation">Motivation</a></li>
+        <li><a href="/resources" class="active">Resources</a></li>
+    </ul>
+</nav>
+
+<!-- ===== RESOURCES CONTENT ===== -->
+<div class="container">
+
+    <h1>📚 Learning Resources</h1>
+    <p class="subtitle">
+        Handpicked resources to help you study smarter, not harder.
+    </p>
+
+    <!-- Greeting -->
+    <h3 id="greeting" class="greeting"></h3>
+
+    <!-- Resource Grid -->
+    <div class="plan-grid">
+
+        <!-- Programming -->
+        <div class="plan-card">
+            <h2>💻 Programming</h2>
+            <ul>
+                <li><a href="https://www.w3schools.com" target="_blank">W3Schools</a></li>
+                <li><a href="https://www.geeksforgeeks.org" target="_blank">GeeksforGeeks</a></li>
+                <li><a href="https://leetcode.com" target="_blank">LeetCode</a></li>
+                <li><a href="https://www.hackerrank.com" target="_blank">HackerRank</a></li>
+            </ul>
+        </div>
+
+        <!-- CS Core Subjects -->
+        <div class="plan-card">
+            <h2>📘 Core Subjects</h2>
+            <ul>
+                <li>Operating Systems</li>
+                <li>DBMS</li>
+                <li>Computer Networks</li>
+                <li>Data Structures & Algorithms</li>
+            </ul>
+        </div>
+
+        <!-- Study & Productivity -->
+        <div class="plan-card">
+            <h2>⏱ Productivity</h2>
+            <ul>
+                <li>Pomodoro Technique</li>
+                <li>Time Blocking</li>
+                <li>Notion / Google Keep</li>
+                <li>Daily To-Do Lists</li>
+            </ul>
+        </div>
+
+        <!-- Career -->
+        <div class="plan-card">
+            <h2>🚀 Career & Jobs</h2>
+            <ul>
+                <li>Resume Building</li>
+                <li>Interview Preparation</li>
+                <li>LinkedIn Profile Optimization</li>
+                <li>Open-Source Contributions</li>
+            </ul>
+        </div>
+
+        <!-- Higher Studies -->
+        <div class="plan-card">
+            <h2>🎓 Higher Studies</h2>
+            <ul>
+                <li>GATE Preparation</li>
+                <li>GRE / TOEFL</li>
+                <li>Research Papers</li>
+                <li>University Shortlisting</li>
+            </ul>
+        </div>
+
+        <!-- Mental Health -->
+        <div class="plan-card">
+            <h2>🧘 Mental Well-Being</h2>
+            <ul>
+                <li>Mindfulness</li>
+                <li>Healthy Sleep</li>
+                <li>Exercise & Breaks</li>
+                <li>Stress Management</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Mentor Tip -->
+    <div class="mentor-tip">
+        💡 <strong>Mentor Tip:</strong>
+        Don’t try to use all resources at once. Pick a few and stay consistent.
+    </div>
+
+    <!-- Actions -->
+    <div class="actions">
+        <a href="/dashboard" class="btn">📊 Dashboard</a>
+        <a href="/daily_plan" class="btn secondary">📅 Daily Plan</a>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

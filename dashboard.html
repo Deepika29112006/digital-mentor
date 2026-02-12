@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard | Digital Mentor{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>📊 Student Dashboard</h1>
+    <p class="subtitle">
+        A quick overview of your personalized learning journey.
+    </p>
+
+    {% if goal %}
+    <div class="mentor-tip">
+    📈 <strong>Weekly Progress:</strong>
+    <p>{{ weekly_percentage }}% completed</p>
+    <a href="/weekly" class="btn">📅 Update Weekly Progress</a>
+</div>
+ 
+    <!-- GREETING -->
+    <div class="mentor-tip">
+        👋 <strong>Welcome back!</strong>
+        <p>
+            Stay consistent. Even small daily efforts build a strong future.
+        </p>
+    </div>
+
+    <!-- OVERVIEW CARDS -->
+    <div class="plan-grid">
+         <div class="plan-card">
+    <h2>🔥 Weekly Consistency</h2>
+    <p>
+        <strong>{{ days_studied }}/7 days</strong>
+    </p>
+    <small>Days you stayed consistent this week</small>
+</div>
+
+        <div class="plan-card">
+            <h2>🎯 Your Goal</h2>
+            <p>
+                <strong>{{ goal | capitalize }}</strong>
+            </p>
+            <small>What you are currently working towards</small>
+        </div>
+
+        <div class="plan-card">
+            <h2>⏰ Daily Study Time</h2>
+            <p>
+                <strong>
+                    {{ time if time else "Not set" }} hours/day
+                </strong>
+            </p>
+            <small>Planned focused study duration</small>
+        </div>
+
+        <div class="plan-card">
+            <h2>🧠 Focus Skill</h2>
+            <p>
+                <strong>
+                    {{ skill if skill else "To be decided" }}
+                </strong>
+            </p>
+            <small>Main area to concentrate on</small>
+        </div>
+
+    </div>
+
+    <!-- MENTOR ADVICE -->
+    <div class="mentor-tip">
+        💡 <strong>Mentor Advice</strong>
+        <p>
+            {{ advice if advice else "Stay focused and revise regularly." }}
+        </p>
+    </div>
+    
+    {% else %}
+
+    <!-- EMPTY STATE -->
+    <div class="mentor-tip">
+        🌱 <strong>Your dashboard is empty</strong>
+        <p>
+            This happens when you haven’t completed the mentor form yet.
+            Answer a few simple questions and your personalized dashboard
+            will be created instantly.
+        </p>
+        <a href="/form" class="btn">🎓 Start My Journey</a>
+    </div>
+
+    {% endif %}
+
+    <!-- ACTION BUTTONS -->
+    <div class="actions">
+    <a href="/daily_plan" class="btn">📅 View Daily Plan</a>
+    <a href="/weekly" class="btn">📊 Weekly Progress</a>
+    <a href="/form" class="btn secondary">🔁 Update Goals</a>
+</div>
+
+
+
+
+{% endblock %}

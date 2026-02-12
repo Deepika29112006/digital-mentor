@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+
+{% block title %}Mentor Result | Digital Mentor{% endblock %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>🎯 Your Personalized Mentor Result</h1>
+    <p class="subtitle">
+        Based on your inputs, here is your customized study and career guidance.
+    </p>
+
+    <!-- SUMMARY -->
+    <div class="plan-grid">
+        <div class="plan-card">
+            <h2>🎓 Academic Year</h2>
+            <p><strong>{{ year }}</strong></p>
+        </div>
+
+        <div class="plan-card">
+            <h2>🎯 Career Goal</h2>
+            <p><strong>{{ goal | capitalize }}</strong></p>
+        </div>
+
+        <div class="plan-card">
+            <h2>⏰ Daily Study Time</h2>
+            <p><strong>{{ time }} hours/day</strong></p>
+        </div>
+    </div>
+
+    <!-- SKILL -->
+    <div class="mentor-tip">
+        🧠 <strong>Recommended Focus Skill:</strong>
+        <p>{{ skill }}</p>
+    </div>
+
+    <!-- ADVICE -->
+    <div class="mentor-tip">
+        💡 <strong>Mentor Advice:</strong>
+        <p>{{ advice }}</p>
+    </div>
+
+    <!-- AI RECOMMENDATION -->
+    <div class="mentor-tip ai-tip">
+    🤖 <strong>AI-Like Smart Recommendation:</strong>
+    <p>
+        {{ ai_recommendation if ai_recommendation else
+        "Stay focused and improve one step every day." }}
+    </p>
+</div>
+
+
+    <!-- STUDY SCHEDULE -->
+    <h2 style="margin-top: 30px;">📅 Suggested Daily Study Schedule</h2>
+
+    <div class="plan-grid">
+        <div class="plan-card morning">
+            <h3>🌅 Morning</h3>
+            <p>{{ morning }}</p>
+        </div>
+
+        <div class="plan-card afternoon">
+            <h3>🌞 Afternoon</h3>
+            <p>{{ afternoon }}</p>
+        </div>
+
+        <div class="plan-card night">
+            <h3>🌙 Night</h3>
+            <p>{{ night }}</p>
+        </div>
+    </div>
+
+<p class="subtitle">
+    Total planned study time: <strong>{{ time }} hours/day</strong>
+</p>
+
+
+    <!-- MOTIVATION -->
+    <div class="mentor-tip">
+        🔥 <strong>Motivation for You:</strong>
+        <p>{{ quote }}</p>
+    </div>
+
+    <!-- ACTIONS -->
+    <div class="actions">
+    <a href="/dashboard" class="btn">📊 Dashboard</a>
+    <a href="/daily_plan" class="btn secondary">📅 Daily Plan</a>
+    <a href="/form" class="btn secondary">🔁 Update</a>
+    <a href="/weekly">Weekly Progress</a>
+
+</div>
+
+
+</div>
+
+{% endblock %}

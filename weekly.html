@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block title %}Weekly Progress | Digital Mentor{% endblock %}
+
+{% block content %}
+
+<div class="container">
+    <h1>📅 Weekly Study Tracker</h1>
+    <p class="subtitle">Mark the days you studied. Consistency matters!</p>
+
+    <form method="POST" action="/weekly" class="weekly-form">
+        {% for day, done in progress.items() %}
+            <label class="day-check">
+                <input type="checkbox" name="{{ day }}" {% if done %}checked{% endif %}>
+                {{ day }}
+            </label>
+        {% endfor %}
+
+        <br><br>
+        <button type="submit" class="btn">✅ Mark Today as Studied</button>
+    </form>
+
+    <div class="mentor-tip">
+        📊 <strong>Weekly Progress:</strong>
+        <p>{{ percentage }}% completed</p>
+    </div>
+
+    <div class="actions">
+        <a href="/dashboard" class="btn secondary">⬅ Back to Dashboard</a>
+    </div>
+</div>
+
+{% endblock %}
